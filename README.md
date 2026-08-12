@@ -97,13 +97,5 @@ python main.py
 
 ---
 
-## License
-
-MIT License.
-
----
-
-## Owner & Philosophy
-
 - **Owner**: Vikash
 - **Thought**: One commit at a time 😊
